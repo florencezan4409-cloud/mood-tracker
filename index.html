@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Tracker Aesthetic</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h1>🌸 Mood Tracker</h1>
+
+            <button id="darkToggle">🌙 Dark Mode</button>
+        </div>
+
+        <label for="mood">Mood kamu hari ini:</label>
+        <select id="mood">
+            <option value="">-- Pilih mood --</option>
+            <option value="senang">Senang 😊</option>
+            <option value="capek">Capek 😩</option>
+            <option value="sedih">Sedih 😢</option>
+            <option value="stres">Stres 😖</option>
+            <option value="kesal">Kesal 😠</option>
+            <option value="ngantuk">Ngantuk 😴</option>
+            <option value="sakit">Sakit 🤒</option>
+        </select>
+
+        <label for="reason">Kenapa kamu merasa begitu?</label>
+        <textarea id="reason" placeholder="Tulis alasannya…"></textarea>
+
+        <button onclick="saveMood()" class="btn-save">Simpan Mood 🌼</button>
+
+        <div id="result"></div>
+
+        <h2>Riwayat Mood</h2>
+        <ul id="history"></ul>
+
+        <h2>Grafik Mood Kamu</h2>
+        <canvas id="moodChart"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
